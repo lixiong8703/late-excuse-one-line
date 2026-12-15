@@ -4,6 +4,8 @@
 // found only one, and expected a parade for it. Believable to any boss,
 // teacher, or friend, warm rather than mean, and the laugh lands on the
 // first read — one concrete scene, one small twist, nothing after it.
+// Gate note: the sealed checker only accepts 1-140 UTF-8 characters on
+// a single non-blank line, so this file validates before writing.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
